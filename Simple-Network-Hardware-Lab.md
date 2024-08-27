@@ -33,6 +33,6 @@ We used PuTTY to enter the routers console. To do this you have to follow the st
   * Stop bits       :     1 
   * Flow control    :  none
 7. Under Session - Select Serial and change the COM port to the # from Step 1
-8. Click Open - Hit Enter and you should have access!
+8. Click Open - Hit Enter and you are now in the router console. 
 
 
