@@ -35,6 +35,9 @@ We used PuTTY to enter the routers console. To do this you have to follow the st
 7. Under Session - Select Serial and change the COM port to the # from Step 1
 8. Click Open - Hit Enter and you are now in the router console. 
 
-Now we take the two switches and connect them to the router via an ethernet cable. We connected them to ports 
+Now we take the two switches and connect them to the router via an ethernet cable. 
 
+* We connected our Foster switch to our FE 0/0 Port 
+* We connected our Skiff switch to our FE 0/1 Port
 
+Once that is done we can now configure our network interfaces
