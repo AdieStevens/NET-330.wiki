@@ -1,6 +1,6 @@
 # Lab Description: 
 
-* In lab we had to build a physical network based off of this diagram in Cisco Packet Tracer: 
+In lab we had to build a physical network based off of this diagram in Cisco Packet Tracer: 
 
 ![image](https://github.com/user-attachments/assets/f46e9120-0427-4896-929a-3cc4c775335b)
 
@@ -34,5 +34,7 @@ We used PuTTY to enter the routers console. To do this you have to follow the st
   * Flow control    :  none
 7. Under Session - Select Serial and change the COM port to the # from Step 1
 8. Click Open - Hit Enter and you are now in the router console. 
+
+Now we take the two switches and connect them to the router via an ethernet cable. We connected them to ports 
 
 
