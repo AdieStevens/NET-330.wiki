@@ -41,3 +41,46 @@ Now we take the two switches and connect them to the router via an ethernet cabl
 * We connected our Skiff switch to our FE 0/1 Port
 
 Once that is done we can now configure our network interfaces
+
+In our router console we want to go to a priveldge user mode by running the command: 
+
+`enable`
+
+Then we want to go into configuration mode
+
+`configure terminal`
+
+First we want to set our Foster network on FE 0/0 Port by running the following command: 
+
+`interface FastEthernet0/0`
+`ip address 192.168.3.1 255.255.255.0`
+`exit`
+
+Now we want to do the same thing on FE 0/1 Port for our Skiff network:
+
+`interface FastEthernet0/1`
+`ip address 192.168.3.1 255.255.255.0`
+`exit`
+
+Now we have our interfaces configured we want to set up our laptop and server with the proper IP configurations: 
+
+Foster laptop: 
+
+IPv4: `192.168.3.2`
+Subnet Mask: `255.255.255.0`
+Default Gateway: `192.168.3.1`
+
+Skiff Server: 
+
+IPv4: `192.168.1.2`
+Subnet Mask: `255.255.255.0`
+Default Gateway: `192.168.1.1`
+
+Now our small network is set up and should be able to talk to one another.
+
+**Troubleshooting:**
+
+* Make sure ethernet and other cables are plugged in all the way 
+* Give router a little time before trying to ping
+
+
