@@ -76,7 +76,7 @@ IPv4: `192.168.1.2`
 Subnet Mask: `255.255.255.0`
 Default Gateway: `192.168.1.1`
 
-Now our small network is set up and should be able to talk to one another.
+After these steps our laptop and server were able to ping one another. 
 
 **Troubleshooting:**
 
