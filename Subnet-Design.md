@@ -60,4 +60,29 @@ You will know you are here when it looks like this:
 
 # Setting Access & Trunk ports on switch
 
+**Configuring Trunk Ports on Switch: Lets say you want to create a trunk port on FastEthernet 0/4 and add VLANs 100 & 200. (NOTE: you must start in conf terminal for this to work)** 
+
+`interface FastEthernet 0/4`
+
+`switchport trunk encapsulation dot1q`
+
+`Switchport trunk allowed vlan 100 add`
+
+`Switchport trunk allowed vlan 200 add`
+
+**Lets say you want to remove vlan 200**
+
+`Switchport trunk allowed vlan 200 remove`
+
+**Configuring Access Ports on Switch: Lets say you want to create an access port on FastEthernet0/3 for VLAN 220 (NOTE: you must start in conf terminal for this to work)**
+
+`interface FastEthernet 0/3`
+
+`switchport mode access`
+
+`switchport acess vlan 220`
+
+**Now the nice thing about access ports is it can only allow one vlan. So if you make a mistake you can just do that command again with your preferred VLAN and it will boot the other one off**
+
+
 # Configure Interfaces in "Ranges" 
