@@ -86,3 +86,31 @@ You will know you are here when it looks like this:
 
 
 # Configure Interfaces in "Ranges" 
+
+**Lets say you want to put a vlan 200 on FastEthernet Ports 1-8. You can do so with the follow command (NOTE: you have to be in conf terminal for this to work) **
+
+`interface range FastEthernet 0/1-8`
+
+That defines your range. Now you can tell this range what vlan it should use: 
+
+`switchport access vlan 200`
+
+# Enable Routing on Multi-Layer Switche
+
+**Say you have a multi-layer switch you want to use as a router. (NOTE: you have to be in conf terminal for this to work)**
+
+`ip routing`
+
+This turns on routing on the multilayer switch
+
+`interface vlan x` 
+
+This brings you into vlan interface config mode
+
+`ip address 10.0.0.1 255.255.255.0`
+
+This sets the ip address of 10.0.0.1 for vlan x on a routing switch
+
+**NOTE:** This only needs to be set on the router-switch acting as the gateway for the vlan
+
+
