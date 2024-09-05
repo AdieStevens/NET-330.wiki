@@ -48,6 +48,16 @@ You will know you are here when it looks like this:
 
 # Creating VLANS on switch
 
+**Creating VLANS on a switch is very easy. For example: say we want to create VLAN number 100 called myvlan:**
+
+`switch> enable `
+
+`switch# conf t `
+
+`switch(config)# vlan 100 `
+
+`switch(config-vlan)#name myvlan `
+
 # Setting Access & Trunk ports on switch
 
 # Configure Interfaces in "Ranges" 
