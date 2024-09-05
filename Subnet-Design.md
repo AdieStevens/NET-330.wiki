@@ -21,6 +21,7 @@ Then the command line will look something like this:
 This mode allows you to configure the device at a global level such as setting up system-wide configurations. To get to this mode you can do it in multiple ways:
 
 `configure terminal`
+
 `conf t` 
 
 **4. Interface Configuration Mode**
@@ -28,6 +29,7 @@ This mode allows you to configure the device at a global level such as setting u
 This mode allows you to configure interfaces: 
 
 `interface fastethernetx/x`
+
 `interface gigabutethernetx/x`
 
 You will know you are here when it looks like this: 
