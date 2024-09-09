@@ -53,13 +53,21 @@ Then we want to go into configuration mode
 First we want to set our Foster network on FE 0/0 Port by running the following command: 
 
 `interface FastEthernet0/0`
+
 `ip address 192.168.3.1 255.255.255.0`
+
+`no shut` to open port
+
 `exit`
 
 Now we want to do the same thing on FE 0/1 Port for our Skiff network:
 
 `interface FastEthernet0/1`
+
 `ip address 192.168.3.1 255.255.255.0`
+
+`no shut` to open port
+
 `exit`
 
 Now we have our interfaces configured we want to set up our laptop and server with the proper IP configurations: 
