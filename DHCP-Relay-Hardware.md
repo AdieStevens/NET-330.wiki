@@ -23,3 +23,19 @@ Editing your dhcp interface
 `nano /etc/default/isc-dhcp-server` 
 
 Edit to `INTERFACESv4="ethX"`
+
+Editing your dhcp configuration
+
+`nano /etc/dhcp/dhcpd.conf`
+
+Then we added the following configurations given to us: 
+
+![image](https://github.com/user-attachments/assets/7b8b9316-60cf-4a0b-b53e-73dd5db1a577)
+
+To start your dhcp server 
+
+`sudo systemctl start isc-dhcp-server`
+
+Then in your foster workstation set your ip configurations to dhcp instead of static
+
+
