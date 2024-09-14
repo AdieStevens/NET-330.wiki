@@ -47,3 +47,9 @@ We need our vlans to talk to our DHCP somehow and to do this we need to set up a
 3. `interface vlan x`
 
 4. `ip helper-address 10.3.10.2`
+
+**Issues Encountered**
+
+Only issue I ran into was going manually into the desktop and changing my network configurations to DHCP rather than static. Theoretically this should work... but it didn't for me. To fix this I simply went into command prompt and did the following command: 
+
+`ipconfig /renew`
