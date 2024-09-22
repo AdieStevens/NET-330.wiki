@@ -26,7 +26,7 @@ To start we got all our neccessary hardware:
 
 # Step 2
 
-Then we started first by configuring our router (Central-MLS) by remoteting into the MLS with a cable console via PuTTY. Here is what was configured below: 
+Then we started **first** by configuring our router (**Central-MLS**) by remoteting into the MLS with a cable console via PuTTY. Here is what was configured below: 
 
 
 
