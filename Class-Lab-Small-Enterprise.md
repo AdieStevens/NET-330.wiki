@@ -24,11 +24,11 @@ To start we got all our neccessary hardware:
 4. 4 Ethernet Cables
 5. 2 USB Kali Drives
 
-# Step 2 
+# Step 2
 
-Then we started first by using a console cable and remotely into each switch via PuTTY to configure them. 
+Then we started first by configuring our router (Central-MLS) by remoteting into the MLS with a cable console via PuTTY. Here is what was configured below: 
 
-**First** we started with our Central-MLS that was acting as our router: 
+
 
 ```
 
@@ -87,4 +87,5 @@ copy run start
 
 ```
 
+Next we configured our **North-Central-Switch: **
 
