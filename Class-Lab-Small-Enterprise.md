@@ -169,18 +169,18 @@ This was pretty straight forward - each kali linux was given an IP address depen
 
 **Clinic Machine:**
 
-**IPv4:** `192.168.20.2`
+IPv4: `192.168.20.2`
 
-**Netmask:** `255.255.255.0`
+Netmask: `255.255.255.0`
 
-**Hostname:** `Central-Clinic-PC`
+Hostname: `Central-Clinic-PC`
 
 **Admin Machine:**
 
-**IPv4:** `192.168.21.2`
+IPv4: `192.168.21.2`
 
-**Netmask:** `255.255.255.0`
+Netmask: `255.255.255.0`
 
-**Hostname:** `Central-Admin-PC`
+Hostname: `Central-Admin-PC`
 
 Once this was **complete**. Our `Central-Admin-PC` and `Central--Clinic-PC` could successfully ping one another. 
