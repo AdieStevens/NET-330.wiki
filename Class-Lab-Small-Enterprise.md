@@ -40,7 +40,7 @@ reboot
 
 ```
 
-Wait to reboot - may take **awhile**
+Wait to reboot - may take **awhile**. Then: 
 
 ```
 # Elevate the terminal
