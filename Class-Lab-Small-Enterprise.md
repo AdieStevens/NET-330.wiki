@@ -28,5 +28,63 @@ To start we got all our neccessary hardware:
 
 Then we started first by using a console cable and remotely into each switch via PuTTY to configure them. 
 
+**First** we started with our Central-MLS that was acting as our router: 
+
+```
+
+# Erase the current configuration
+write erase
+
+# Reboot the switch
+reboot
+
+```
+
+Wait to reboot - may take **awhile**
+
+```
+# Elevate the terminal
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Enable routing
+ip routing
+
+# Set the hostname of the switch
+hostname Central-MLS
+
+# Configure VLAN 200
+vlan 200
+name Central-Clinic
+ip address 192.168.20.1 255.255.255.0
+
+# Configure VLAN 210
+vlan 210
+name Central-Admin
+ip address 192.168.21.1 255.255.255.0
+
+# Exit out of the VLAN configuration
+exit
+
+# Configuring the GigabitEthernet2/0/1 interface
+int GigabitEthernet2/0/1
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 210
+
+# Configuring the GigabitEthernet2/0/2 interface
+int GigabitEthernet2/0/2
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 210
+
+# Exit out of the configuration terminal and save the running configuration to the startup configuration 
+exit
+exit
+copy run start
+
+```
 
 
