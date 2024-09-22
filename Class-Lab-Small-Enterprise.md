@@ -87,5 +87,77 @@ copy run start
 
 ```
 
-Next we configured our **North-Central-Switch: **
+# Step 3 
+
+**Next** we wanted to configure our switches. **BUT** first we needed to factory reset our switches because there appeared to be a previous password set on the switch that we did not know. We did this by unplugging the switch, then holding down the mode button and plugged the switch button back in. After this we recieved the text signifying that the switch was put in recovery mode. 
+
+From here we did: 
+
+```
+# Initalize the flash file system
+flash_init
+
+# View the contents of flash
+dir flash:
+
+# Delete the configuration and VLAN information
+del flash:config.text
+del flash:vlan.dat
+
+# Boot the switch
+boot
+```
+
+After this, we restarted our switches and then they were reset so now we could continue on with our configurations. 
+
+# Step 4
+
+**Configuring our North Central and South Central switches**. 
+
+This was our configuration on both switches: 
+
+```
+# Elevate the terminal
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Change the hostname 
+# North-Central-Switch ONLY:
+hostname North-Central-Switch
+# South-Central-Switch ONLY:
+hostname South-Central-Switch
+
+# Configure VLAN 200
+vlan 200
+name Central-Clinic
+ip address 192.168.20.1 255.255.255.0
+
+# Configure VLAN 210
+vlan 210
+name Central-Admin
+ip address 192.168.21.1 255.255.255.0
+
+# Exit out of the VLAN configuration
+exit
+
+# Select the GigabitEthernet2/0/2 interface 
+int GigabitEthernet2/0/2
+
+# Set the switchport mode to trunk and the encapsulation method to dot1q
+switchport trunk encapsulation dot1q
+switchport mode trunk
+
+# North-Central-Switch ONLY: Set trunk access for the newly created VLAN 200 (Central Clinic)
+switchport trunk allowed vlan add 200
+
+# South-Central-Switch ONLY: Set trunk access for the newly created VLAN 210 (Central Admin)
+switchport trunk allowed vlan add 210
+
+# Exit out of the configuration terminal and save the running configuration to the startup configuration 
+exit
+exit
+copy run start
+```
 
