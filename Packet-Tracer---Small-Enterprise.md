@@ -21,4 +21,15 @@
 | 140  | Counseling | 150          | 10.20.6.0  | 255.255.255.0  | 10.20.6.1      |
 | 1    | default    | 150          | 10.20.7.0  | 255.255.255.0  | 10.20.7.1      |
 
- 
+Next we want to design our network in packet tracer using the following devices: 
+
+1. 1 3560-24PS multilayer switch
+2. 6 2960-24TT switches
+3. 2 Server-PTs
+
+Then distrubute these according to the layer we were told to put them on. In packet tracer so far it looked like this: 
+
+![image](https://github.com/user-attachments/assets/476fdf5e-7b35-4b1a-a340-8ad7d0d90a85)
+
+
+
