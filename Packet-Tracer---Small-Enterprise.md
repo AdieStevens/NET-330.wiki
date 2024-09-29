@@ -33,5 +33,28 @@ Then distrubute these according to the layer we were told to put them on. In pac
 
 ![image](https://github.com/user-attachments/assets/476fdf5e-7b35-4b1a-a340-8ad7d0d90a85)
 
+## Build
+
+After we finished our design now we want to configure out devices.
+
+**Hospital Router:**
+
+
+**North & South Core Switch:**
+
+
+**North & South Wing Edge Switch:**
+
+
+**Data-Center-Core Switch:**
+
+
+**DHCP Server:**
+
+
+**Clients in North Wing Edge:**
+
+
+**DNS:**
 
 
