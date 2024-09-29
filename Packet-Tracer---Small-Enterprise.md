@@ -24,7 +24,9 @@
 **Next** we want to design our network in packet tracer using the following devices: 
 
 **1.** 1 3560-24PS multilayer switch
+
 **2.** 6 2960-24TT switches
+
 **3.** 2 Server-PTs
 
 Then distrubute these according to the layer we were told to put them on. In packet tracer so far it looked like this: 
