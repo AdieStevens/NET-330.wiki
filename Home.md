@@ -5,6 +5,7 @@
 * [[ DHCP Relay Hardware ]] 
 * [[ DHCP Server in Packet Tracer ]]
 * [[ Class Lab Small Enterprise ]]
+* [[ Packet Tracer - Small Enterprise ]] 
 
 # Assignments 
 
