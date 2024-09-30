@@ -131,6 +131,42 @@ switchport trunk remove x
 
 **North & South Wing Edge Switch:**
 
+Add VLANS
+
+```
+# Same as before not typing it out again
+```
+
+Assign 6 ports to Clinic VLAN 
+
+```
+interface range Fastethernet 0/4-9
+switchport access vlan 110
+```
+
+Assign 4 ports to Visitor VLAN
+
+```
+interface range FastEthernet 0/10-13
+switchport access vlan 120
+```
+
+Assign 6 ports to Office
+
+```
+interface range FastEthernet 0/14-19
+switchport access vlan 130
+```
+
+Configure trunk port to connect core switch
+
+```
+interface FastEthernet0/1
+Switchport trunk encapsulation dot1q
+Switchport mode trunk
+Switchport trunk allowed vlan x
+Switchport trunk remove x
+```
 
 **Data-Center-Core Switch:**
 
