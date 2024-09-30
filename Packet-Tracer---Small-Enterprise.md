@@ -227,4 +227,3 @@ Subnet Mask: `255.255.255.0`
 **Updated** DHCP server to assign DNS Server to clients 
 
 
-
