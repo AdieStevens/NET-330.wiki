@@ -100,7 +100,33 @@ Switchport trunk allowed vlan add 1 # Did this same thing with 110, 120, 130 and
 
 **North & South Core Switch:**
 
+Add VLANS
 
+```
+vlan x (110,120,130,140)
+name x
+```
+
+Configure trunk ports to connect router and edge switch
+
+```
+# GigabitEthernet0/1 - This is to connect to router
+
+interface GigabitEthernet0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan x
+switchport trunk remove x # (don't really NEED to do this)
+
+# FastEthernet0/1 - This is to connect to edge switch
+
+interface FastEthernet0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan x
+switchport trunk remove x
+
+```
 
 
 **North & South Wing Edge Switch:**
