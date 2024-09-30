@@ -39,6 +39,57 @@ After we finished our design now we want to configure out devices.
 
 **Hospital Router:**
 
+```
+#Enable Routing 
+ip routing 
+
+#Add Vlans to Router
+vlan 110 
+name Clinic
+
+vlan 120
+name Visitor
+
+vlan 130
+name Office
+
+vlan 140
+name Counseling
+
+#Adding IP addresses to VLAN Interfaces 
+
+vlan 110
+Interface vlan 110
+Ip address 10.20.0.1 255.255.254.0
+No shutdown
+
+vlan 120
+Interface vlan 120
+Ip address 10.20.2.1 255.255.254.0
+No shutdown
+
+Vlan 130
+Interface vlan 130
+Ip address 10.20.4.1 255.255.254.0
+No shutdown
+
+Vlan 140
+Interface vlan 140
+Ip address 10.20.6.1 255.255.255.0
+No shutdown
+
+Vlan 1 
+Interface vlan 1
+Ip address 10.20.7.1 255.255.255.0
+No shutdown
+
+# Configure Trunk ports to connect to core switches
+
+Switchport trunk encapsulation dot1q
+Switchport mode trunk
+Switchport trunk allowed vlan add 1 # Did this same thing with 110, 120, 130 and 140 
+
+```
 
 **North & South Core Switch:**
 
