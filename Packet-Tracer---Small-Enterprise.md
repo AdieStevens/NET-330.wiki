@@ -170,8 +170,13 @@ Switchport trunk remove x
 
 **Data-Center-Core Switch:**
 
+This one was really easy because my VLAN 1 was the only one needed on this switch, sense vlan 1 is the defualt it is on every switch so no need to configure. All I did was **connect Data-Center-Core to Router** with FA0/1 - FA0/1
 
 **DHCP Server:**
+
+IPv4: `10.20.7.2`
+Subnet: `255.255.255.0`
+Gateway: `10.20.7.1`
 
 
 **Clients in North Wing Edge:**
