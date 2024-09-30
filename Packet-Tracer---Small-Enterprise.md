@@ -177,7 +177,9 @@ This one was really easy because my VLAN 1 was the only one needed on this switc
 DHCP Network Config: 
 
 IPv4: `10.20.7.2`
+
 Subnet: `255.255.255.0`
+
 Gateway: `10.20.7.1`
 
 Creating DHCP Pools for the client VLANS: 
@@ -206,9 +208,23 @@ Ip helper-address 10.20.7.2
 
 DNS Network config: 
 
-IPv4: 10.20.7.3
-Gateway: 10.20.7.1
-Subnet Mask: 255.255.255.0
+IPv4: `10.20.7.3`
+
+Gateway: `10.20.7.1`
+
+Subnet Mask: `255.255.255.0`
+
+**Then** Connect to Data-Center-Core
+
+**Enable** DNS services: 
+
+![{D2B94BBD-2EBB-4156-8875-E5005C3BB52E}](https://github.com/user-attachments/assets/83775d03-906e-481b-b840-9a45650311f0)
+
+**Created** A records from my two servers: 
+
+![{3B341DC3-1920-41F7-9F3F-647895C6D962}](https://github.com/user-attachments/assets/9f45b836-7d0c-4370-899e-1cafc21004f1)
+
+**Updated** DHCP server to assign DNS Server to clients 
 
 
 
