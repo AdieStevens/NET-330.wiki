@@ -174,14 +174,41 @@ This one was really easy because my VLAN 1 was the only one needed on this switc
 
 **DHCP Server:**
 
+DHCP Network Config: 
+
 IPv4: `10.20.7.2`
 Subnet: `255.255.255.0`
 Gateway: `10.20.7.1`
 
+Creating DHCP Pools for the client VLANS: 
 
-**Clients in North Wing Edge:**
+* Followed my old documentation found [here](https://github.com/AdieStevens/NET-330/wiki/DHCP-Server-in-Packet-Tracer)
 
+* Then just adjusted the network configs according to my subnet table
+
+**Remember** to turn dhcp services "on" in the PT services window: 
+
+![{34CEC853-4880-41CE-97FA-46C82B636662}](https://github.com/user-attachments/assets/9b78105e-72e6-49a3-b450-6d4e0bb314ec)
+
+**Then** connect server to Data Cetner Core switch
+
+Setting Helper Addresses: 
+
+```
+#In router
+
+Interface Vlan x 
+Ip helper-address 10.20.7.2
+# DO This for every VLAN
+```
 
 **DNS:**
+
+DNS Network config: 
+
+IPv4: 10.20.7.3
+Gateway: 10.20.7.1
+Subnet Mask: 255.255.255.0
+
 
 
