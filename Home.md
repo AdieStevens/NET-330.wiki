@@ -7,6 +7,7 @@
 * [[ Class Lab Small Enterprise ]]
 * [[ Packet Tracer - Small Enterprise ]] 
 * [[ NAT Configuration - Static NAT ]]
+* [[ NAT Configuration - PAT ]]
 # Assignments 
 
 
