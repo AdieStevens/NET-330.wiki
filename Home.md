@@ -6,7 +6,7 @@
 * [[ DHCP Server in Packet Tracer ]]
 * [[ Class Lab Small Enterprise ]]
 * [[ Packet Tracer - Small Enterprise ]] 
-
+* [[ NAT Configuration - Static NAT ]]
 # Assignments 
 
 
