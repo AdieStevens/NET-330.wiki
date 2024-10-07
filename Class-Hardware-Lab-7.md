@@ -8,3 +8,9 @@
 
 
 **Here is our groups network:**
+
+| Vlan Name | VLAN ID | Group   | Network Address | Subnet Mask | Default GW     |
+|-----------|---------|---------|-----------------|-------------|----------------|
+| Backbone  | 1       | All     | 153.104.1.0     | /24         | 153.104.1.60   |
+| G6-Admin  | 600     | 6       | 172.16.60.0     | /24         | 172.16.60.1    |
+| G6-Staff  | 610     | 6       | 172.16.61.0     | /24         | 172.16.61.1    |
