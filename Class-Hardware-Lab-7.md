@@ -17,3 +17,54 @@
 
 
 ## Part 1 - Configure MLS 
+
+First we wanted to configure our multi layer switch
+
+```
+# Erase any old configurations 
+
+write erase
+relaod
+
+#Elavate and configure terminal
+
+enable
+conf t
+
+#enable routing and set hostname
+
+ip routing
+set hostname G6-MLS
+
+#Configure VLANS 
+
+vlan 600
+name G6-Admin
+interface vlan 600
+ip address 172.16.60.1 255.255.255.0
+
+vlan 610
+name G6-Staff
+interface vlan 610
+ip address 172.16.61.1 255.255.255.0
+
+interface vlan 1
+ip address 153.104.1.60 255.255.255.0
+
+exit
+
+#Configure Interfaces
+
+int GigabitEthernet 1/0/1 #Our ethernet connected to our core switch
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 600
+switchport trunk allowed vlan add 610
+switchport trunk allowed vlan add 1
+
+int GigabitEthernet 1/0/2 #Our ethernet connected to the public web server at 153.104.5.10
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 600
+switchport trunk allowed vlan add 610
+switchport trunk allowed vlan add 1
+
+```
