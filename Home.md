@@ -8,6 +8,7 @@
 * [[ Packet Tracer - Small Enterprise ]] 
 * [[ NAT Configuration - Static NAT ]]
 * [[ NAT Configuration - PAT ]]
+* [[ NAT LAB - Champlain Example ]] 
 * [[ Class Hardware Lab 7]]
 # Assignments 
 
