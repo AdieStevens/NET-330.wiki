@@ -66,4 +66,16 @@ show ip nat translation
 
 ```
 
+## Part 3 
+
+**Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server**
+
+```
+# Our inside and outside has already been set
+
+# Set up static NAT Mapping
+
+ip nat inside source static 192.168.7.2 219.93.144.9
+```
+
 
