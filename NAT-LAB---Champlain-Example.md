@@ -1,6 +1,8 @@
 ## Lab Goals
 
-1. Configure IP addressing/gateways on all PC's and Servers using the IP Subnet Table provided
+**#1:**
+
+Configure IP addressing/gateways on all PC's and Servers using the IP Subnet Table provided
 
 2. Configure PAT on CC Border Router so that Foster and Skiff PC's can ping the BT server.(45 POINTS)
 * Remember: Foster and Skiff are using private IP addresses (192.168....) - so they can use a shared public IP to access Internet services (such as the Burlington Telecom Server)
