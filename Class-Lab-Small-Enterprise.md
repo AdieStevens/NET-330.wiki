@@ -36,7 +36,7 @@ Then we started **first** by configuring our router (**Central-MLS**) by remotet
 write erase
 
 # Reboot the switch
-reboot
+reload
 
 ```
 
