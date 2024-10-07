@@ -13,7 +13,7 @@
 
 * Use Lab 6-2 as a reference for the configuration
 
-2. Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server(15 POINTS)
+3. Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server(15 POINTS)
 
 * You want Internet users to be able to access your internal Public web server - but it is using a private address
 
