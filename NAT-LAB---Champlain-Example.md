@@ -4,24 +4,29 @@
 
 Configure IP addressing/gateways on all PC's and Servers using the IP Subnet Table provided
 
-2. Configure PAT on CC Border Router so that Foster and Skiff PC's can ping the BT server.(45 POINTS)
-* Remember: Foster and Skiff are using private IP addresses (192.168....) - so they can use a shared public IP to access Internet services (such as the Burlington Telecom Server)
+**#2**
 
-* Must demonstrate that NAT is working by showing ip nat translation table.  You will need to ping the server from CC pc's to generate entries in the table
+Configure PAT on CC Border Router so that Foster and Skiff PC's can ping the BT server.(45 POINTS)
 
-* Hint: access lists can have more than one network in them - just enter a "access-list 1 permit..." line for each network that is allowed (Skiff and Foster)
+   * Remember: Foster and Skiff are using private IP addresses (192.168....) - so they can use a shared public IP to access Internet services (such as the Burlington Telecom Server)
 
-* Remember: make sure to use an IP from the Champlain Public Network as the PAT pool address
+   * Must demonstrate that NAT is working by showing ip nat translation table.  You will need to ping the server from CC pc's to generate entries in the table
 
-* Use Lab 6-2 as a reference for the configuration
+   * Hint: access lists can have more than one network in them - just enter a "access-list 1 permit..." line for each network that is allowed (Skiff and Foster)
 
-3. Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server(15 POINTS)
+   * Remember: make sure to use an IP from the Champlain Public Network as the PAT pool address
 
-* You want Internet users to be able to access your internal Public web server - but it is using a private address
+   * Use Lab 6-2 as a reference for the configuration
 
-* Pub Web Server is assigned a 192.168.7.0/24 address - but needs to be reached on a 219.93.144.0 address by BT server
+**#3** 
 
-* Use Lab 6-1 as a reference
+Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server(15 POINTS)
+
+   * You want Internet users to be able to access your internal Public web server - but it is using a private address
+
+    * Pub Web Server is assigned a 192.168.7.0/24 address - but needs to be reached on a 219.93.144.0 address by BT server
+
+   * Use Lab 6-1 as a reference
 
 **This is the subnet we are following:**
 
