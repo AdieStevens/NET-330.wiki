@@ -1,15 +1,33 @@
-# Labs
+## Week 1
 
 * [[ Simple Network Hardware Lab ]]
+
+## Week 2
+
 * [[ Subnet Design ]]
+
+## Week 3
+
 * [[ DHCP Relay Hardware ]] 
 * [[ DHCP Server in Packet Tracer ]]
+
+## Week 4
+
 * [[ Class Lab Small Enterprise ]]
+
+## Week 5
+
 * [[ Packet Tracer - Small Enterprise ]] 
+
+## Week 6
+
 * [[ NAT Configuration - Static NAT ]]
 * [[ NAT Configuration - PAT ]]
 * [[ NAT LAB - Champlain Example ]] 
+
+## Week 7
+
 * [[ Class Hardware Lab 7]]
-# Assignments 
+
 
 
