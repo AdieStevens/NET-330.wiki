@@ -33,3 +33,32 @@ router ospf 1
 network 10.17.1.0 0.0.0.7 area 0
 ```
 
+## DataCenter-Router3 Configurations
+
+```
+# Defining VLANS
+vlan x
+ip address 10.17.1.2/29
+vlan x
+Ip address 10.17.1.22/30
+vlan x
+Ip address 10.17.1.33/30
+
+# Setting interfaces
+
+Interface ge1/0/1
+switchport access vlan 100
+Interface ge1/0/2
+switchport access vlan 110
+Interface ge1/0/3
+switchport access vlan 120
+
+#Setting up OSPF
+
+router ospf 1
+network 10.17.1.1 0.0.0.7 area 0
+network 10.17.1.20 0.0.0.3 area 0
+network 10.17.1.32 0.0.0.3 area 0
+
+
+```
