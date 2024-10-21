@@ -53,12 +53,32 @@ switchport access vlan 110
 Interface ge1/0/3
 switchport access vlan 120
 
-#Setting up OSPF
+# Setting up OSPF
 
 router ospf 1
 network 10.17.1.1 0.0.0.7 area 0
 network 10.17.1.20 0.0.0.3 area 0
 network 10.17.1.32 0.0.0.3 area 0
+```
 
+## West-Router4 Configurations
 
 ```
+# Configure interfaces
+Int fa0/0 #to datacenter
+Ip address 10.17.1.34 255.255.255.252
+No shut
+
+Int fa0/1 #West-Net
+Ip address 10.17.40.1 255.255.255.0
+No shut
+
+# Configuring OSPF
+
+ip routing
+router ospf 1
+network 10.17.40.0 0.0.0.255 area 0
+network 10.17.1.32 0.0.0.3 area 0
+
+```
+
