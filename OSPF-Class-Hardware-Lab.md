@@ -82,3 +82,22 @@ network 10.17.1.32 0.0.0.3 area 0
 
 ```
 
+## East-Router2 Configurations:
+
+```
+# Configuring interfaces: 
+
+Int fa0/0
+Ip address 10.17.1.21 255.255.255.252
+No shut
+
+Int fa0/1
+Ip address 10.17.20.0 255.255.255.0
+No shut
+
+#Configuring OSPF 
+
+router ospf 1
+Network 10.0.17.20.0  0.0.0.255 area 0
+Network 10.0.17.1.21  0.0.0.7 area 0
+```
