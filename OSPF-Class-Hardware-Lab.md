@@ -13,3 +13,23 @@ However, we want to make it so West-PC can ping East-PC without setting static r
 | DataCenter-to-WestRouter4     | 10.17.1.32      | 255.255.255.252 | 10.17.1.33      | Data Center-Router       |
 | East                          | 10.17.20.0      | 255.255.255.0   | 10.17.20.1      | East-Router              |
 | West                          | 10.17.40.0      | 255.255.255.0   | 10.17.40.1      | West-Router              |
+
+## Border-Router 1 Configurations:
+
+```
+#Erase all old configs
+write erase
+reload
+
+#Set IP address for interface
+ip address 10.17.1.1 255.255.255.248
+no shutdown
+exit
+
+#Enable OSPF
+router ospf 1
+
+#Add physical connections to OSPF table
+network 10.17.1.0 0.0.0.7 area 0
+```
+
