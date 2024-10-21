@@ -29,5 +29,9 @@
 
 * [[ Class Hardware Lab 7]]
 
+## Week 8
+
+* [[ OSPF Class Hardware Lab ]]
+
 
 
