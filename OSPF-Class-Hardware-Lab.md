@@ -103,3 +103,18 @@ router ospf 1
 Network 10.0.17.20.0  0.0.0.255 area 0
 Network 10.0.17.1.21  0.0.0.7 area 0
 ```
+
+## West and East PC's
+
+```
+#West IP configs
+10.17.40.2
+255.255.255.0
+10.17.40.1 # Default Gateway
+
+#East IP Configs
+10.17.20.2
+255.255.255.0
+10.17.20.1 # Default Gateway
+
+```
