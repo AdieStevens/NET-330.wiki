@@ -14,6 +14,9 @@ However, we want to make it so West-PC can ping East-PC without setting static r
 | East                          | 10.17.20.0      | 255.255.255.0   | 10.17.20.1      | East-Router              |
 | West                          | 10.17.40.0      | 255.255.255.0   | 10.17.40.1      | West-Router              |
 
+
+**IMPORTANT NOTE: While configuring OSPF you have to pay attention to which network is connected to which port. Make sure you keep note of this if you are doing it physically. If you are doing this in packet tracer make sure to turn on 'show port numbers' in prefrences**
+
 ## Border-Router 1 Configurations:
 
 ```
