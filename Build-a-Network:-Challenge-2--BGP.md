@@ -135,3 +135,37 @@ neighbor 192.168.1.2 remote-as 2054
 network 192.168.1.0 mask 255.255.255.252
 
 ```
+
+## Pacific-ISP-Router
+
+```
+# Assign Interfaces
+
+interface FastEthernet 0/0
+ip address 192.168.1.2 255.255.255.252
+no shut
+
+interface FastEthernet 0/1
+ip address 192.168.3.1 255.255.255.252
+no shut
+
+interface Serial 0/1/0
+ip address 192.168.4.1 255.255.255.252
+no shut
+
+#Enable BGP 
+
+router bgp 2054
+
+# Define Neighbors: 
+
+neighbor 192.168.1.1 remote-as 1010
+neighbor 192.168.3.2 remote-as 34908
+neighbor 192.168.4.2 remote-as 5132
+
+#Advertise Network: 
+
+network 192.168.3.0 mask 255.255.255.252
+network 192.168.4.0 mask 255.255.255.252
+```
+
