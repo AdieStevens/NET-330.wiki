@@ -57,3 +57,52 @@ router ospf 1
 network 172.16.20.0 0.0.0.255 area 0
 network 172.16.0.0 0.0.0.3 area 0
 ```
+
+## BTV - Router
+
+This is almost the same as the first challenge first we want to set up ospf and configure interfaces like before: 
+
+```
+# Assign Interface
+
+enable
+conf t
+interface FastEthernet 0/0
+ip address 172.16.10.1 255.255.255.0
+no shut
+exit
+
+interface Serial 0/1/0 
+ip address 172.16.0.1 255.255.255.252
+no shut
+
+# Configuring OSPF
+
+routeer ospf 1
+network 172.16.10.0 0.0.0.255 area 0
+network 172.16.0.0 0.0.0.3 area 0
+```
+
+**However,** now we want to set up a default static routte, enable BGP, define BGP neighbor relationship, redistrubute routes learned from OSPF and finally advertise the network. Here is how this was done: 
+
+```
+# Setting static route on router so that any traffic with a destination that isn't already in the routing table will be forwarded to the specified next-hop ip address
+
+ip route 0.0.0.0 0.0.0.0 192.168.2.1
+
+# Enable BGP
+
+router bgp 3033
+
+# Define a BGP neighbor relationship
+
+neighbor 192.168.2.1 remote-as 1010
+
+# Redistrubute routes learned from OSPF
+
+redistribute ospf 1
+
+# Advertise the network
+
+network 192.168.2.0 mask 255.255.255.252
+```
