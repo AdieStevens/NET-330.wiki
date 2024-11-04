@@ -33,5 +33,7 @@
 
 * [[ OSPF Class Hardware Lab ]]
 
+## Week 9
 
+* [[ Build a Network: Challenge 1 ]] 
 
