@@ -106,3 +106,32 @@ redistribute ospf 1
 
 network 192.168.2.0 mask 255.255.255.252
 ```
+
+## Vermont-ISP-Router
+
+```
+# Assign Interfaces
+
+interface FastEthernet 0/0
+ip address 192.168.1.1 255.255.255.252
+no shut
+exit
+
+interface FastEthernet 0/1
+ip address 192.168.2.1 255.255.255.252
+no shut
+
+# Enable bgp
+
+router bgp 1010
+
+# Define Neighbors
+
+neighbor 192.168.2.2 remote-as 3033
+neighbor 192.168.1.2 remote-as 2054
+
+# Advertise Network
+
+network 192.168.1.0 mask 255.255.255.252
+
+```
