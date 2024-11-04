@@ -169,3 +169,28 @@ network 192.168.3.0 mask 255.255.255.252
 network 192.168.4.0 mask 255.255.255.252
 ```
 
+## Partner-Co-Router
+
+```
+# Assign Interfaces: 
+
+interface FastEthernet 0/0
+ip address 192.168.3.2 255.255.255.252
+no shut
+
+interface FastEthernet 0/1
+ip address 10.15.6.1 255.255.255.0
+no shut
+
+# Enable BGP
+
+router bgp 34908
+
+# Define neighbor
+
+192.168.3.1 remote-as 2054
+
+# Advertise Network
+
+network 10.15.6.0 mask 255.255.255.0
+```
