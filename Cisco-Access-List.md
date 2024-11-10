@@ -4,7 +4,7 @@ Here is our network that came fully configured:
 
 ![image](https://github.com/user-attachments/assets/765b023f-34f5-4171-a917-da6f43f1b284)
 
-Goals: 
+**Goals:** 
 
 **1: Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL**
 
