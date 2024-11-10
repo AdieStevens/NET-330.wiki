@@ -22,6 +22,31 @@ Here is our network that came fully configured:
 
 ## Goal #1: 
 
+**Router 3**
 
+```
+enable # enter password
+conf t
+
+# Start Configuration of Standard ACL and give it a name
+ip access-list standard STND-1
+
+# Specify a deny rule so that any traffic coming from 192.168.11.0/24 subnet using wildcard mask.
+deny 192.168.11.0 0.0.0.255
+
+# Allow all other traffic that does not mean the deny statement above
+permit any
+
+exit
+interface serial 0/0/0
+
+# Apply ACL on serial interface that faces router 1
+ip access-group STND-1 in
+
+# Save config
+exit
+exit
+write memory
+```
 
 
