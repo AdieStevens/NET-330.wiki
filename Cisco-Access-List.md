@@ -8,8 +8,6 @@ Here is our network that came fully configured:
 
 **1: Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL**
 
-* Rr is a typo - should be R2
-
 * PC3 (192.168.11.10) should not be able to ping PC5 (192.168.30.10
 
 * PC1 should be able to ping PC5
@@ -22,6 +20,8 @@ Here is our network that came fully configured:
 
 * PC1 should be able to ping everything else
 
-## Goal #1
+## Goal #1: 
+
+
 
 
